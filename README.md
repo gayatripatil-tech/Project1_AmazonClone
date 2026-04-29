@@ -36,7 +36,7 @@ amazon-clone/
 1. Clone the repository
 
 bash
-git clone https://github.com/your-username/amazon-clone.git
+git clone https://github.com/gayatripatil-tech/Project1_AmazonClone.git
 
 2. Open the folder
 
